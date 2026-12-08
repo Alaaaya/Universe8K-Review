@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/transparent" android:focusable="true" android:layout_width="148.0dp" android:layout_height="125.0dp" android:layout_margin="10.0dp" android:stateListAnimator="@animator/app_item_animator"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:id="@id/icon_layout" android:background="@drawable/app_selector" android:duplicateParentState="true" android:layout_width="148.0dp" android:layout_height="86.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.card.MaterialCardView android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3.0dp" app:cardBackgroundColor="@color/black_30">
+            <ImageView android:id="@id/app_item_icon" android:background="@color/transparent" android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/all_apps_icon" android:scaleType="fitCenter" />
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <TextView android:textColor="@color/white_d" android:ellipsize="marquee" android:gravity="center" android:id="@id/app_item_title" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" android:text="Parental Control Pare" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:fontFamily="@font/noto_sans_display_medium" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/icon_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="mlanguage">
+        <item>العربية</item>
+        <item>Dansk</item>
+        <item>English</item>
+        <item>Deutsch</item>
+        <item>Italiano</item>
+        <item>Portugal</item>
+        <item>Español</item>
+        <item>Türkçe</item>
+    </string-array>
+    <string-array name="mlocale">
+        <item>ar</item>
+        <item>da</item>
+        <item>en</item>
+        <item>de</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>es</item>
+        <item>tr</item>
+    </string-array>
+    <string-array name="module_items">
+        <item>@string/television</item>
+        <item>@string/movies</item>
+        <item>@string/series</item>
+        <item>@string/change_server</item>
+        <item>@string/settings</item>
+        <item>@string/clear_data</item>
+    </string-array>
+    <string-array name="settings_items">
+        <item>@string/change_player</item>
+        <item>@string/change_theme</item>
+        <item>@string/parental_control</item>
+        <item>@string/speed_test</item>
+        <item>@string/change_language</item>
+        <item>@string/auto_launch</item>
+        <item>@string/app_updates</item>
+        <item>@string/account_info</item>
+    </string-array>
+</resources>

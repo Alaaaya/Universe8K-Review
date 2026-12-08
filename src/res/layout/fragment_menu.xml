@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/black_overlay" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/top_upper_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_14sdp" android:paddingStart="@dimen/_25sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/weather_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/_20sdp">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/_7sdp" android:textColor="@color/colorMoreDarkGrey" android:id="@id/username_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/_7sdp" android:textColor="@color/colorMoreDarkGrey" android:gravity="center" android:id="@id/expiry_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_below="@id/username_tv" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@id/hor_line_layout" android:layout_width="wrap_content" android:layout_height="@dimen/_20sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:layout_toRightOf="@id/weather_layout">
+            <View android:id="@id/hor_line_dt" android:background="@color/transparent60" android:layout_width="1.0dp" android:layout_height="@dimen/_15sdp" android:layout_marginTop="@dimen/_1sdp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/date_time_linear_layout" android:layout_width="wrap_content" android:layout_height="@dimen/_20sdp" android:layout_toRightOf="@id/hor_line_layout">
+            <TextView android:textSize="@dimen/_8sdp" android:textColor="@color/colorMoreDarkGrey" android:id="@id/showtime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/_1sdp" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/_7sdp" android:textColor="@color/colorMoreDarkGrey" android:id="@id/showdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_13sdp" android:layout_alignParentRight="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:id="@id/city2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/_8sdp" android:textColor="@color/colorMoreDarkGrey" android:id="@id/min_weather_temp2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <TextView android:textSize="@dimen/_8sdp" android:textColor="@color/colorMoreDarkGrey" android:id="@id/max_weather_temp2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+            </LinearLayout>
+            <ImageView android:id="@id/weather_icon2" android:layout_width="@dimen/_17sdp" android:layout_height="@dimen/_17sdp" android:layout_marginLeft="@dimen/_2sdp" android:layout_marginTop="@dimen/_3sdp" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/_8sdp" android:textColor="@color/transparent60" android:id="@id/weather_con2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/transparent" android:paddingLeft="@dimen/_10sdp" android:paddingRight="@dimen/_10sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/guideline2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/top_upper_layout">
+        <ImageView android:layout_gravity="center" android:id="@id/logo_image_view" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_80sdp" android:src="@drawable/ibo_pro_logo" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:gravity="center" android:id="@id/logo_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=" " android:fontFamily="@font/noto_sans_display_bold" />
+        <TextView android:textSize="@dimen/_8sdp" android:textColor="@color/ibo_red" android:gravity="center" android:id="@id/logo_caption" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The Best Next Generation Player" android:fontFamily="@font/noto_sans_display_medium" />
+    </LinearLayout>
+    <androidx.leanback.widget.VerticalGridView android:orientation="horizontal" android:id="@id/module_list_view" android:paddingTop="@dimen/_12sdp" android:focusable="true" android:scrollbars="none" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_25sdp" android:paddingEnd="@dimen/_25sdp" app:flow_horizontalAlign="center" app:layout_constraintTop_toBottomOf="@id/guideline2" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,212 @@
+.class public Lz0/h;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final a:Lc1/c$b;
+
+.field public final b:Landroid/content/Context;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:Lz0/p$c;
+
+.field public final e:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final f:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "La1/a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final g:Z
+
+.field public final h:I
+
+.field public final i:Ljava/util/concurrent/Executor;
+
+.field public final j:Z
+
+.field public final k:Z
+
+.field public final l:Z
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lc1/c$b;Lz0/p$c;Ljava/util/List;ZILjava/util/concurrent/Executor;Ljava/util/concurrent/Executor;Landroid/content/Intent;ZZLjava/util/Set;Ljava/lang/String;Ljava/io/File;Ljava/util/concurrent/Callable;Ljava/util/List;Ljava/util/List;)V
+    .locals 2
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "LambdaLast"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Ljava/lang/String;",
+            "Lc1/c$b;",
+            "Lz0/p$c;",
+            "Ljava/util/List<",
+            "Lz0/p$b;",
+            ">;Z",
+            "Ljava/lang/Object;",
+            "Ljava/util/concurrent/Executor;",
+            "Ljava/util/concurrent/Executor;",
+            "Landroid/content/Intent;",
+            "ZZ",
+            "Ljava/util/Set<",
+            "Ljava/lang/Integer;",
+            ">;",
+            "Ljava/lang/String;",
+            "Ljava/io/File;",
+            "Ljava/util/concurrent/Callable<",
+            "Ljava/io/InputStream;",
+            ">;",
+            "Ljava/lang/Object;",
+            "Ljava/util/List<",
+            "Ljava/lang/Object;",
+            ">;",
+            "Ljava/util/List<",
+            "La1/a;",
+            ">;)V"
+        }
+    .end annotation
+
+    move-object v0, p0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    move-object v1, p3
+
+    iput-object v1, v0, Lz0/h;->a:Lc1/c$b;
+
+    move-object v1, p1
+
+    iput-object v1, v0, Lz0/h;->b:Landroid/content/Context;
+
+    move-object v1, p2
+
+    iput-object v1, v0, Lz0/h;->c:Ljava/lang/String;
+
+    move-object v1, p4
+
+    iput-object v1, v0, Lz0/h;->d:Lz0/p$c;
+
+    move v1, p6
+
+    iput-boolean v1, v0, Lz0/h;->g:Z
+
+    move v1, p7
+
+    iput v1, v0, Lz0/h;->h:I
+
+    move-object v1, p8
+
+    iput-object v1, v0, Lz0/h;->i:Ljava/util/concurrent/Executor;
+
+    if-eqz p10, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    iput-boolean v1, v0, Lz0/h;->j:Z
+
+    move v1, p11
+
+    iput-boolean v1, v0, Lz0/h;->k:Z
+
+    move v1, p12
+
+    iput-boolean v1, v0, Lz0/h;->l:Z
+
+    if-nez p17, :cond_1
+
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    move-result-object v1
+
+    goto :goto_1
+
+    :cond_1
+    move-object/from16 v1, p17
+
+    :goto_1
+    iput-object v1, v0, Lz0/h;->e:Ljava/util/List;
+
+    if-nez p18, :cond_2
+
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    move-result-object v1
+
+    goto :goto_2
+
+    :cond_2
+    move-object/from16 v1, p18
+
+    :goto_2
+    iput-object v1, v0, Lz0/h;->f:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(II)Z
+    .locals 2
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    if-le p1, p2, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    if-eqz p1, :cond_1
+
+    iget-boolean p1, p0, Lz0/h;->l:Z
+
+    if-eqz p1, :cond_1
+
+    return v1
+
+    :cond_1
+    iget-boolean p1, p0, Lz0/h;->k:Z
+
+    if-eqz p1, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v0, 0x0
+
+    :goto_1
+    return v0
+.end method

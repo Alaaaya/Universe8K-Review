@@ -1,0 +1,11 @@
+src/build/
+src/dist/
+out/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.log
+.env
+.env.*
+*.pass

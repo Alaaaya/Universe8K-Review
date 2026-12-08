@@ -1,0 +1,252 @@
+.class public final La4/e;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Lh3/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        La4/e$a;,
+        La4/e$b;
+    }
+.end annotation
+
+
+# instance fields
+.field public final o:Lh3/g;
+
+.field public final p:I
+
+.field public final q:La3/p;
+
+.field public final r:Landroid/util/SparseArray;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/SparseArray<",
+            "La4/e$a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public s:Z
+
+.field public t:La4/e$b;
+
+.field public u:J
+
+.field public v:Lh3/o;
+
+.field public w:[La3/p;
+
+
+# direct methods
+.method public constructor <init>(Lh3/g;ILa3/p;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, La4/e;->o:Lh3/g;
+
+    iput p2, p0, La4/e;->p:I
+
+    iput-object p3, p0, La4/e;->q:La3/p;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 3
+
+    iget-object v0, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
+
+    move-result v0
+
+    new-array v0, v0, [La3/p;
+
+    const/4 v1, 0x0
+
+    :goto_0
+    iget-object v2, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {v2}, Landroid/util/SparseArray;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_0
+
+    iget-object v2, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {v2, v1}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La4/e$a;
+
+    iget-object v2, v2, La4/e$a;->e:La3/p;
+
+    aput-object v2, v0, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    iput-object v0, p0, La4/e;->w:[La3/p;
+
+    return-void
+.end method
+
+.method public b(La4/e$b;JJ)V
+    .locals 6
+
+    iput-object p1, p0, La4/e;->t:La4/e$b;
+
+    iput-wide p4, p0, La4/e;->u:J
+
+    iget-boolean v0, p0, La4/e;->s:Z
+
+    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
+
+    const-wide/16 v3, 0x0
+
+    if-nez v0, :cond_1
+
+    iget-object p1, p0, La4/e;->o:Lh3/g;
+
+    invoke-interface {p1, p0}, Lh3/g;->j(Lh3/h;)V
+
+    cmp-long p1, p2, v1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, La4/e;->o:Lh3/g;
+
+    invoke-interface {p1, v3, v4, p2, p3}, Lh3/g;->e(JJ)V
+
+    :cond_0
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, La4/e;->s:Z
+
+    goto :goto_1
+
+    :cond_1
+    iget-object v0, p0, La4/e;->o:Lh3/g;
+
+    cmp-long v5, p2, v1
+
+    if-nez v5, :cond_2
+
+    move-wide p2, v3
+
+    :cond_2
+    invoke-interface {v0, v3, v4, p2, p3}, Lh3/g;->e(JJ)V
+
+    const/4 p2, 0x0
+
+    :goto_0
+    iget-object p3, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {p3}, Landroid/util/SparseArray;->size()I
+
+    move-result p3
+
+    if-ge p2, p3, :cond_3
+
+    iget-object p3, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {p3, p2}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, La4/e$a;
+
+    invoke-virtual {p3, p1, p4, p5}, La4/e$a;->e(La4/e$b;J)V
+
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    :goto_1
+    return-void
+.end method
+
+.method public j(II)Lh3/q;
+    .locals 3
+
+    iget-object v0, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La4/e$a;
+
+    if-nez v0, :cond_2
+
+    iget-object v0, p0, La4/e;->w:[La3/p;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-static {v0}, Ls4/a;->d(Z)V
+
+    new-instance v0, La4/e$a;
+
+    iget v1, p0, La4/e;->p:I
+
+    if-ne p2, v1, :cond_1
+
+    iget-object v1, p0, La4/e;->q:La3/p;
+
+    goto :goto_1
+
+    :cond_1
+    const/4 v1, 0x0
+
+    :goto_1
+    invoke-direct {v0, p1, p2, v1}, La4/e$a;-><init>(IILa3/p;)V
+
+    iget-object p2, p0, La4/e;->t:La4/e$b;
+
+    iget-wide v1, p0, La4/e;->u:J
+
+    invoke-virtual {v0, p2, v1, v2}, La4/e$a;->e(La4/e$b;J)V
+
+    iget-object p2, p0, La4/e;->r:Landroid/util/SparseArray;
+
+    invoke-virtual {p2, p1, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    :cond_2
+    return-object v0
+.end method
+
+.method public p(Lh3/o;)V
+    .locals 0
+
+    iput-object p1, p0, La4/e;->v:Lh3/o;
+
+    return-void
+.end method
